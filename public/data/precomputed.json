@@ -1,19 +1,19 @@
 {
-  "totalRecords":431127,
-  "uniqueSpecies":9186,
+  "totalRecords":432117,
+  "uniqueSpecies":9198,
   "uniqueFamilies":536,
   "uniqueCountiesObserved":92,
-  "shannonDiversityUnfiltered":6.724605,
+  "shannonDiversityUnfiltered":6.726613,
   "yearObservedMin":1880,
   "yearObservedMax":2026,
   "yearFilterFloor":1880,
   "yearFilterCeil":2026,
   "totalCountiesInIndiana":92,
-  "recordsWithoutCounty":62922,
+  "recordsWithoutCounty":62926,
   "recordsWithoutYear":10736,
-  "recordsWithoutMonth":38886,
-  "recordsWithoutSpecies":28665,
+  "recordsWithoutMonth":38938,
+  "recordsWithoutSpecies":28701,
   "recordsOutOfBboxCoords":266,
   "recordsYearOutOfRange":16,
-  "dataVersion":"c9083932fa5cb562"
+  "dataVersion":"c0db5034f5b2df33"
 }
